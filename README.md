@@ -1,3 +1,5 @@
+> This guide was written at 42 Adelaide, and the pictures in it belong to [pasqualerossi](https://github.com/pasqualerossi). A second guide, for students at 1337, is in [Born2beRoot_Student_Guide.md](Born2beRoot_Student_Guide.md).
+
 ## Born2BeRoot Guide 
 This guide has 8 Parts: 
 - Part 1 - Downloading Your Virtual Machine
